@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>Arrusted Development</title>
+    <subtitle>Go beyond tutorials. Learn networking, databases, OS internals, compilers, and more — with practical Rust and systems projects designed for curious engineers.</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://arrusteddevelopment.github.io/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://arrusteddevelopment.github.io"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-12-17T00:00:00+00:00</updated>
+    <id>https://arrusteddevelopment.github.io/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Recommended Resources for Learning Rust</title>
+        <published>2026-12-17T00:00:00+00:00</published>
+        <updated>2026-12-17T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://arrusteddevelopment.github.io/blog/learning-rust/"/>
+        <id>https://arrusteddevelopment.github.io/blog/learning-rust/</id>
+        
+        <summary type="html">&lt;p&gt;Suppose you have a log file and you only care about errors. Can you print those lines without copying each one into a new string? Here’s how to use three free Rust resources to answer that question.&lt;&#x2F;p&gt;</summary>
+        
+    </entry>
+</feed>

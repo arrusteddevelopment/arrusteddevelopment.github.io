@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://arrusteddevelopment.github.io/js/theme.min.js" integrity="sha384-pb++s6uBRKaQv+iAXpgA/H3IlpLZdO14tTwuCI7uXmz4aaZdByoCcM+6BhynMq/1"></script>
+  <link rel="stylesheet" href="https://arrusteddevelopment.github.io/abridge.css?h=2bdf63c2a8e4fe572dc5" />
+  <meta charset="utf-8" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="base" content="https://arrusteddevelopment.github.io" />
+  <meta name="HandheldFriendly" content="True" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="theme-color" content="#333333" />
+  <meta name="msapplication-TileColor" content="#333333" />
+  <link rel="icon" type="image/svg+xml" href="https://arrusteddevelopment.github.io/ferris.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://arrusteddevelopment.github.io/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="https://arrusteddevelopment.github.io/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="https://arrusteddevelopment.github.io/favicon-16x16.png" />
+  <link rel="alternate" type="application/atom+xml" title="Arrusted Development Atom Feed" href="https://arrusteddevelopment.github.io/atom.xml" />
+  <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <title>Recommended Resources for Learning Rust | Arrusted Development</title>
+  <meta name="author" content="Tom Shetler" />
+  <meta name="copyright" content="Arrusted Development" />
+  <meta name="description" content="Use three free Rust resources to build a tiny log filter and understand borrowing." />
+  <link rel="canonical" href="https://arrusteddevelopment.github.io/blog/learning-rust/" />
+  <meta name="keywords" content="Rust, Systems, C, Go, Programming, Tutorial" />
+  <meta property="og:url" content="https://arrusteddevelopment.github.io/blog/learning-rust/" />
+  <meta name="twitter:url" content="https://arrusteddevelopment.github.io/blog/learning-rust/" />
+  <meta property="og:description" content="Use three free Rust resources to build a tiny log filter and understand borrowing." />
+  <meta name="twitter:description" content="Use three free Rust resources to build a tiny log filter and understand borrowing." />
+  <meta property="og:title" content="Recommended Resources for Learning Rust | Arrusted Development" />
+  <meta name="twitter:title" content="Recommended Resources for Learning Rust | Arrusted Development" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://arrusteddevelopment.github.io/ferris_512.png" />
+  <meta property="og:image" content="https://arrusteddevelopment.github.io/ferris_512.png" />
+  <meta property="og:site_name" content="Arrusted Development" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:updated_time" content="2026-12-17" />
+  <script defer src="https://arrusteddevelopment.github.io/js/abridge_nopwa.min.js?h=da86cb0a199b3ccbdff1" integrity="sha384-vIpObQoso10COS540XqkYFIjE+P0OwczzYDnC2D28QZ8O6slixwCc+F1xxYZKvFr"></script>
+  <noscript><link rel="stylesheet" href="https://arrusteddevelopment.github.io/nojs.css" /></noscript>
+</head>
+<body>
+  <header>
+    <nav>
+      <div><big><a href="https://arrusteddevelopment.github.io" title="Arrusted Development"><img src="https://arrusteddevelopment.github.io/logo.png" alt="Arrusted Development" width="130" height="130" /></a></big></div>
+      <div>
+
+        <div>
+          <ul><li><a class="s110" href="https:&#x2F;&#x2F;github.com&#x2F;arrusteddevelopment" target="_blank"> github </a></li><li><a class="s110" href="https:&#x2F;&#x2F;www.linkedin.com&#x2F;in&#x2F;tom-shetler&#x2F;" target="_blank"> linkedin </a></li><li><a class="s110" href="https://arrusteddevelopment.github.io/about/"> about </a></li><li><i type="reset" id="mode" class="js svgs adjust"></i></ul>
+        </div>
+
+        <div>
+          <div>
+            <form autocomplete=off class="js" name="goSearch" id="searchbox">
+              <div class="searchd">
+                <input id="searchinput" type="text" placeholder="Search" title="Search" />
+                <button type="submit" title="Search" class="svgs svgm search"></button>
+              </div>
+              <div class="results"><div id="suggestions"></div></div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </nav>
+    <hr />
+  </header>
+  <main>
+    <article>
+      <h1><a href="https://arrusteddevelopment.github.io/blog/learning-rust/">Recommended Resources for Learning Rust</a></h1>
+
+      <span class="s95"> Tom Shetler <span class="rpad"></span> December 17, 2026 <span class="rpad"></span> #<a href="https://arrusteddevelopment.github.io/tags/rust/">Rust</a>  #<a href="https://arrusteddevelopment.github.io/tags/projects/">Projects</a> </span>
+
+    
+
+
+<p>Suppose you have a log file and you only care about errors. Can you print those lines without copying each one into a new string? Here’s how to use three free Rust resources to answer that question.</p>
+<span id="continue-reading"></span><h2 id="overview">Overview</h2>
+<p>Start with <a rel="noopener" target="_blank" href="https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html">chapter 4 of The Rust Programming Language</a>. Pay attention to the difference between a <code>String</code>, which owns its text, and a <code>&amp;str</code>, which borrows a slice of it.</p>
+<p>Then try the move semantics exercises in <a rel="noopener" target="_blank" href="https://github.com/rust-lang/rustlings">Rustlings</a>. Before you run each one, predict which variable owns the data at the end. If the compiler disagrees, look for the line where ownership changed hands.</p>
+<h2 id="build-a-log-filter">Build a log filter</h2>
+<p>Save this as <code>filter.rs</code> and run <code>rustc filter.rs &amp;&amp; ./filter</code> in your terminal.</p>
+<pre data-lang="rust" class="language-rust z-code"><code class="language-rust" data-lang="rust"><span class="z-source z-rust"><span class="z-meta z-function z-rust"><span class="z-meta z-function z-rust"><span class="z-storage z-type z-function z-rust">fn</span> </span><span class="z-entity z-name z-function z-rust">main</span></span><span class="z-meta z-function z-rust"><span class="z-meta z-function z-parameters z-rust"><span class="z-punctuation z-section z-parameters z-begin z-rust">(</span></span><span class="z-meta z-function z-rust"><span class="z-meta z-function z-parameters z-rust"><span class="z-punctuation z-section z-parameters z-end z-rust">)</span></span></span></span><span class="z-meta z-function z-rust"> </span><span class="z-meta z-function z-rust"><span class="z-meta z-block z-rust"><span class="z-punctuation z-section z-block z-begin z-rust">{</span>
+</span></span></span><span class="z-source z-rust"><span class="z-meta z-function z-rust"><span class="z-meta z-block z-rust">    <span class="z-storage z-type z-rust">let</span> log <span class="z-keyword z-operator z-assignment z-rust">=</span> <span class="z-support z-type z-rust">String</span><span class="z-meta z-path z-rust"><span class="z-punctuation z-accessor z-rust">::</span></span>from<span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-begin z-rust">(</span><span class="z-string z-quoted z-double z-rust"><span class="z-punctuation z-definition z-string z-begin z-rust">&quot;</span>INFO ready<span class="z-constant z-character z-escape z-rust">\n</span>ERROR timeout<span class="z-constant z-character z-escape z-rust">\n</span>INFO retrying<span class="z-punctuation z-definition z-string z-end z-rust">&quot;</span></span></span><span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-end z-rust">)</span></span><span class="z-punctuation z-terminator z-rust">;</span>
+</span></span></span><span class="z-source z-rust"><span class="z-meta z-function z-rust"><span class="z-meta z-block z-rust">    <span class="z-keyword z-control z-rust">for</span> line <span class="z-keyword z-operator z-rust">in</span> log<span class="z-punctuation z-accessor z-dot z-rust">.</span><span class="z-support z-function z-rust">lines</span><span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-begin z-rust">(</span></span><span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-end z-rust">)</span></span> <span class="z-meta z-block z-rust"><span class="z-punctuation z-section z-block z-begin z-rust">{</span>
+</span></span></span></span><span class="z-source z-rust"><span class="z-meta z-function z-rust"><span class="z-meta z-block z-rust"><span class="z-meta z-block z-rust">        <span class="z-keyword z-control z-rust">if</span> <span class="z-storage z-type z-rust">let</span> <span class="z-support z-type z-rust">Some</span><span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-begin z-rust">(</span>message</span><span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-end z-rust">)</span></span> <span class="z-keyword z-operator z-assignment z-rust">=</span> line<span class="z-punctuation z-accessor z-dot z-rust">.</span><span class="z-support z-function z-rust">strip_prefix</span><span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-begin z-rust">(</span><span class="z-string z-quoted z-double z-rust"><span class="z-punctuation z-definition z-string z-begin z-rust">&quot;</span>ERROR <span class="z-punctuation z-definition z-string z-end z-rust">&quot;</span></span></span><span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-end z-rust">)</span></span> <span class="z-meta z-block z-rust"><span class="z-punctuation z-section z-block z-begin z-rust">{</span>
+</span></span></span></span></span><span class="z-source z-rust"><span class="z-meta z-function z-rust"><span class="z-meta z-block z-rust"><span class="z-meta z-block z-rust"><span class="z-meta z-block z-rust">            <span class="z-support z-macro z-rust">println!</span><span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-begin z-rust">(</span></span><span class="z-meta z-group z-rust"><span class="z-string z-quoted z-double z-rust"><span class="z-punctuation z-definition z-string z-begin z-rust">&quot;</span><span class="z-constant z-other z-placeholder z-rust">{message}</span><span class="z-punctuation z-definition z-string z-end z-rust">&quot;</span></span></span><span class="z-meta z-group z-rust"><span class="z-punctuation z-section z-group z-end z-rust">)</span></span><span class="z-punctuation z-terminator z-rust">;</span>
+</span></span></span></span></span><span class="z-source z-rust"><span class="z-meta z-function z-rust"><span class="z-meta z-block z-rust"><span class="z-meta z-block z-rust"><span class="z-meta z-block z-rust">        </span><span class="z-meta z-block z-rust"><span class="z-punctuation z-section z-block z-end z-rust">}</span></span>
+</span></span></span></span><span class="z-source z-rust"><span class="z-meta z-function z-rust"><span class="z-meta z-block z-rust"><span class="z-meta z-block z-rust">    </span><span class="z-meta z-block z-rust"><span class="z-punctuation z-section z-block z-end z-rust">}</span></span>
+</span></span></span><span class="z-source z-rust"><span class="z-meta z-function z-rust"><span class="z-meta z-block z-rust"></span><span class="z-meta z-block z-rust"><span class="z-punctuation z-section z-block z-end z-rust">}</span></span></span>
+</span></code></pre>
+<p>You should see just <code>timeout</code>. Both <code>line</code> and <code>message</code> point into the original string. The loop can borrow that text because <code>log</code> stays alive until the end of <code>main</code>.</p>
+<h2 id="read-the-return-type">Read the return type</h2>
+<p>Look up <a rel="noopener" target="_blank" href="https://doc.rust-lang.org/std/primitive.str.html#method.strip_prefix">strip_prefix in the standard library</a>. Its return type, <code>Option&lt;&amp;str&gt;</code>, tells you two things. The prefix might be missing, and a successful match gives you borrowed text. That’s why a single <code>if let</code> can skip the other lines and give you the message to print.</p>
+<h2 id="try-it-yourself">Try it yourself</h2>
+<p>Add a line that says <code>INFO previous ERROR cleared</code>. It should stay silent. Now change the filter to print warnings as well as errors. Can you do it without allocating another <code>String</code>?</p>
+
+    </article>
+
+    <div class="sblock">
+      <div class="blockdiv sticky">
+        <a class="b s150" href="#">Index</a>
+        <div>
+          <a href="#overview">Overview</a>
+        </div>
+        <div>
+          <a href="#build-a-log-filter">Build a log filter</a>
+        </div>
+        <div>
+          <a href="#read-the-return-type">Read the return type</a>
+        </div>
+        <div>
+          <a href="#try-it-yourself">Try it yourself</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="c">
+      <nav class="tpad"><div></div></nav>
+      <nav class="vpad">
+        <a class="rpad s90" href="https://arrusteddevelopment.github.io/sitemap.xml" target="_blank"> Sitemap </a>
+      </nav>
+      <p class="s80"> &copy; <span id="year">2026</span> Arrusted Development</p>
+    </div>
+  </footer>
+</body>
+</html>
